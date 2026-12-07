@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArchSense wearable plantar loading and arch-index analysis | Shiva Sai Thadem</title>
+<meta name="description" content="Built a wearable insole to estimate arch index during standing and walking using plantar loading measured by seven force-sensitive resistors.">
+<link rel="stylesheet" href="../../site.css">
+<script defer src="../../search.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="../../index.html">Shiva Sai Thadem</a>
+    <div class="nav-links">
+      <a href="../../index.html#about">About Me</a>
+      <a href="../../index.html#experience">Experience</a>
+      <a href="../../index.html#projects">Projects</a>
+      <a href="../../index.html#publications">Publications</a>
+      <a href="#contact">Résumé &amp; Contact</a>
+      <button type="button" class="search-toggle" aria-label="Search projects" aria-controls="project-search" hidden>
+        <span class="search-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<dialog id="project-search" aria-labelledby="search-title">
+  <form method="dialog" class="search-header">
+    <h2 id="search-title">Search projects</h2>
+    <button class="filter" type="submit">Close</button>
+  </form>
+  <label for="project-query">Project title</label>
+  <input id="project-query" type="search" autocomplete="off" autofocus>
+  <p id="search-status" aria-live="polite" hidden>No matching projects.</p>
+  <ul class="search-results"><li><a href="../../projects/ait-gait/index.html">IMU gait phase segmentation</a></li><li><a href="../../projects/smart-socks/index.html">Smart Socks for gait and rehabilitation</a></li><li><a href="../../projects/archsense/index.html">ArchSense wearable plantar loading and arch-index analysis</a></li><li><a href="../../projects/tongue-mouse/index.html">Tongue-controlled assistive mouse</a></li><li><a href="../../projects/dual-chamber/index.html">Dual-chamber capacitive uroflowmeter</a></li><li><a href="../../projects/ultrasonic/index.html">Ultrasonic uroflowmeter</a></li><li><a href="../../projects/gait-mat/index.html">Capacitive gait analysis mat</a></li><li><a href="../../projects/rapd/index.html">Pupillometer and deep learning for pupil response assessment</a></li></ul>
+</dialog>
+<main id="main" class="wrap detail">
+      <a class="subtle" href="../../index.html#engineering">Back to Engineering projects</a>
+      <header class="detail-header">
+        <p class="kicker">Team lead · February–November 2025</p>
+        <h1>ArchSense wearable plantar loading and arch-index analysis</h1>
+
+        <p class="lede">Built a wearable insole to estimate arch index during standing and walking using plantar loading measured by seven force-sensitive resistors.</p>
+
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Arch Index</li><li>Plantar Pressure</li><li>ESP32</li></ul>
+        <a class="button repo-link" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/archsense/README.md">View project on GitHub</a>
+      </header>
+      <div class="detail-grid"><div class="detail-figures"><figure><a class="visual" href="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/archsense.webp" aria-label="Open full-size image for ArchSense wearable plantar loading and arch-index analysis">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/archsense.webp" alt="ArchSense prototype worn on the foot, annotated placement of seven force-sensitive resistors, and the strap-mounted electronics enclosure." width="1600" height="1000" loading="eager">
+    </a><figcaption>ArchSense prototype worn on the foot, annotated placement of seven force-sensitive resistors, and the strap-mounted electronics enclosure.</figcaption></figure><figure><a class="visual" href="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/archsense-workflow.webp"><img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/archsense-workflow.webp" alt="ArchSense hardware-to-software workflow from the project materials." loading="lazy"></a>
+        <figcaption>ArchSense hardware-to-software workflow from the project materials.</figcaption></figure></div><div class="detail-copy"><section><h2>My contribution</h2><p>I led the two-person team and developed the insole, sensor calibration workflow, and embedded C++ firmware.</p></section><section><h2>How it works</h2><p>Seven FSR 402 sensors sample loading at the heel, midfoot, and forefoot. A CD74HC4067 multiplexer feeds the ESP32 for sequential acquisition, calibration, and Wi-Fi monitoring.</p></section><section><h2>Results and status</h2><p>The prototype estimates static, dynamic, and cumulative arch indices using the midfoot’s contribution to total sampled loading during standing and walking.</p></section></div></div>
+    </main>
+<footer id="contact" class="footer">
+  <div class="wrap footer-layout">
+    <h2>Résumé &amp; Contact</h2>
+    <div class="contact-links">
+      <a class="button" href="../../assets/shiva-sai-thadem-resume.pdf" download>Download résumé (PDF)</a>
+      <a class="subtle" href="https://www.linkedin.com/in/shivasai-thadem/">LinkedIn</a>
+      <a class="subtle" href="https://github.com/shivasaithadem">GitHub</a>
+      <a class="subtle" href="mailto:shivasai.thadem762@gmail.com">Email Shiva</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

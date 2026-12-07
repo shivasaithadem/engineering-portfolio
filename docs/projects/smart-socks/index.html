@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Socks for gait and rehabilitation | Shiva Sai Thadem</title>
+<meta name="description" content="Trained a 1D CNN on dorsal-foot accelerometer signals to classify level walking, stair ascent, and stair descent.">
+<link rel="stylesheet" href="../../site.css">
+<script defer src="../../search.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="../../index.html">Shiva Sai Thadem</a>
+    <div class="nav-links">
+      <a href="../../index.html#about">About Me</a>
+      <a href="../../index.html#experience">Experience</a>
+      <a href="../../index.html#projects">Projects</a>
+      <a href="../../index.html#publications">Publications</a>
+      <a href="#contact">Résumé &amp; Contact</a>
+      <button type="button" class="search-toggle" aria-label="Search projects" aria-controls="project-search" hidden>
+        <span class="search-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<dialog id="project-search" aria-labelledby="search-title">
+  <form method="dialog" class="search-header">
+    <h2 id="search-title">Search projects</h2>
+    <button class="filter" type="submit">Close</button>
+  </form>
+  <label for="project-query">Project title</label>
+  <input id="project-query" type="search" autocomplete="off" autofocus>
+  <p id="search-status" aria-live="polite" hidden>No matching projects.</p>
+  <ul class="search-results"><li><a href="../../projects/ait-gait/index.html">IMU gait phase segmentation</a></li><li><a href="../../projects/smart-socks/index.html">Smart Socks for gait and rehabilitation</a></li><li><a href="../../projects/archsense/index.html">ArchSense wearable plantar loading and arch-index analysis</a></li><li><a href="../../projects/tongue-mouse/index.html">Tongue-controlled assistive mouse</a></li><li><a href="../../projects/dual-chamber/index.html">Dual-chamber capacitive uroflowmeter</a></li><li><a href="../../projects/ultrasonic/index.html">Ultrasonic uroflowmeter</a></li><li><a href="../../projects/gait-mat/index.html">Capacitive gait analysis mat</a></li><li><a href="../../projects/rapd/index.html">Pupillometer and deep learning for pupil response assessment</a></li></ul>
+</dialog>
+<main id="main" class="wrap detail">
+      <a class="subtle" href="../../index.html#projects">Back to AI &amp; ML projects</a>
+      <header class="detail-header">
+        <p class="kicker">IIIT Hyderabad and NIT Rourkela · January–October 2025</p>
+        <h1>Smart Socks for gait and rehabilitation</h1>
+        <p class="method">1D convolutional neural network</p>
+        <p class="lede">Trained a 1D CNN on dorsal-foot accelerometer signals to classify level walking, stair ascent, and stair descent.</p>
+        <p class="metric">
+      <strong>87.7%</strong>
+      <span>Macro-F1 on the subject-independent test split</span>
+    </p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Wearable IMUs</li><li>Activity Classification</li><li>1D CNN</li></ul>
+        <a class="button repo-link" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/smart-socks/README.md">View project on GitHub</a>
+      </header>
+      <div class="detail-grid"><div class="detail-figures"><figure><a class="visual" href="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/smart-socks.webp" aria-label="Open full-size image for Smart Socks for gait and rehabilitation">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/smart-socks.webp" alt="Foot-mounted sensor photo and reference diagram of a sock-mounted accelerometer." width="1560" height="576" loading="eager">
+    </a><figcaption>Foot-mounted sensor photo and reference diagram of a sock-mounted accelerometer.</figcaption></figure></div><div class="detail-copy"><section><h2>My contribution</h2><p>I developed the recognition pipeline and prepared and presented the Smart Socks demonstration at iHub, IIIT Hyderabad.</p></section><section><h2>How it works</h2><p>I filtered and normalized the signals and split the data by participant. Of 25 participants, 15 were used for training, 5 for validation, and 5 for testing. I selected the model checkpoint by validation macro-F1.</p></section><section><h2>Results and status</h2><p>The subsequent evaluation yielded 87.7% macro-F1. The class-wise F1 scores were 88.1% for level walking, 89.8% for stair ascent, and 85.3% for stair descent.</p></section></div></div>
+    </main>
+<footer id="contact" class="footer">
+  <div class="wrap footer-layout">
+    <h2>Résumé &amp; Contact</h2>
+    <div class="contact-links">
+      <a class="button" href="../../assets/shiva-sai-thadem-resume.pdf" download>Download résumé (PDF)</a>
+      <a class="subtle" href="https://www.linkedin.com/in/shivasai-thadem/">LinkedIn</a>
+      <a class="subtle" href="https://github.com/shivasaithadem">GitHub</a>
+      <a class="subtle" href="mailto:shivasai.thadem762@gmail.com">Email Shiva</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tongue-controlled assistive mouse | Shiva Sai Thadem</title>
+<meta name="description" content="Built an inertial sensing interface to demonstrate hands-free Bluetooth cursor control on Windows.">
+<link rel="stylesheet" href="../../site.css">
+<script defer src="../../search.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="../../index.html">Shiva Sai Thadem</a>
+    <div class="nav-links">
+      <a href="../../index.html#about">About Me</a>
+      <a href="../../index.html#experience">Experience</a>
+      <a href="../../index.html#projects">Projects</a>
+      <a href="../../index.html#publications">Publications</a>
+      <a href="#contact">Résumé &amp; Contact</a>
+      <button type="button" class="search-toggle" aria-label="Search projects" aria-controls="project-search" hidden>
+        <span class="search-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<dialog id="project-search" aria-labelledby="search-title">
+  <form method="dialog" class="search-header">
+    <h2 id="search-title">Search projects</h2>
+    <button class="filter" type="submit">Close</button>
+  </form>
+  <label for="project-query">Project title</label>
+  <input id="project-query" type="search" autocomplete="off" autofocus>
+  <p id="search-status" aria-live="polite" hidden>No matching projects.</p>
+  <ul class="search-results"><li><a href="../../projects/ait-gait/index.html">IMU gait phase segmentation</a></li><li><a href="../../projects/smart-socks/index.html">Smart Socks for gait and rehabilitation</a></li><li><a href="../../projects/archsense/index.html">ArchSense wearable plantar loading and arch-index analysis</a></li><li><a href="../../projects/tongue-mouse/index.html">Tongue-controlled assistive mouse</a></li><li><a href="../../projects/dual-chamber/index.html">Dual-chamber capacitive uroflowmeter</a></li><li><a href="../../projects/ultrasonic/index.html">Ultrasonic uroflowmeter</a></li><li><a href="../../projects/gait-mat/index.html">Capacitive gait analysis mat</a></li><li><a href="../../projects/rapd/index.html">Pupillometer and deep learning for pupil response assessment</a></li></ul>
+</dialog>
+<main id="main" class="wrap detail">
+      <a class="subtle" href="../../index.html#engineering">Back to Engineering projects</a>
+      <header class="detail-header">
+        <p class="kicker">Team lead · June 2026–present</p>
+        <h1>Tongue-controlled assistive mouse</h1>
+
+        <p class="lede">Built an inertial sensing interface to demonstrate hands-free Bluetooth cursor control on Windows.</p>
+
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Assistive Technology</li><li>Bluetooth LE</li><li>Embedded Systems</li></ul>
+        <a class="button repo-link" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/tongue-mouse/README.md">View project on GitHub</a>
+      </header>
+      <div class="detail-grid"><div class="detail-figures"><figure><a class="visual" href="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/tongue-mouse.webp" aria-label="Open full-size image for Tongue-controlled assistive mouse">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/tongue-mouse.webp" alt="KiCad schematic of the later ICM-45605 SPI front end for the compact PCB." width="1099" height="772" loading="eager">
+    </a><figcaption>KiCad schematic of the later ICM-45605 SPI front end for the compact PCB.</figcaption></figure></div><div class="detail-copy"><section><h2>My contribution</h2><p>I led the three-person team and designed a 20 × 15 mm PCB in KiCad for later integration and verification.</p></section><section><h2>How it works</h2><p>The bench prototype uses an MPU6050 and nRF52840 with Zephyr RTOS. It calibrates a neutral position, smooths the signals, applies a dead zone, and sends cursor movement through BLE HID.</p></section><section><h2>Results and status</h2><p>The bench prototype demonstrated cursor control on Windows. The routed miniaturized board uses an ICM-45605 over SPI and awaits hardware integration and verification.</p></section></div></div>
+    </main>
+<footer id="contact" class="footer">
+  <div class="wrap footer-layout">
+    <h2>Résumé &amp; Contact</h2>
+    <div class="contact-links">
+      <a class="button" href="../../assets/shiva-sai-thadem-resume.pdf" download>Download résumé (PDF)</a>
+      <a class="subtle" href="https://www.linkedin.com/in/shivasai-thadem/">LinkedIn</a>
+      <a class="subtle" href="https://github.com/shivasaithadem">GitHub</a>
+      <a class="subtle" href="mailto:shivasai.thadem762@gmail.com">Email Shiva</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

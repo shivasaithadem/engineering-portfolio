@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biomedical AI &amp; Machine Learning Portfolio | Shiva Sai Thadem</title>
+<meta name="description" content="Shiva Sai Thadem’s biomedical engineering portfolio featuring gait phase segmentation, 1D CNN activity classification, and a deep-learning pupillometer prototype.">
+<link rel="stylesheet" href="site.css">
+<script defer src="search.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top top-home">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html">Shiva Sai Thadem</a>
+    <div class="nav-links">
+      <a href="#about">About Me</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="#contact">Résumé &amp; Contact</a>
+      <button type="button" class="search-toggle" aria-label="Search projects" aria-controls="project-search" hidden>
+        <span class="search-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<dialog id="project-search" aria-labelledby="search-title">
+  <form method="dialog" class="search-header">
+    <h2 id="search-title">Search projects</h2>
+    <button class="filter" type="submit">Close</button>
+  </form>
+  <label for="project-query">Project title</label>
+  <input id="project-query" type="search" autocomplete="off" autofocus>
+  <p id="search-status" aria-live="polite" hidden>No matching projects.</p>
+  <ul class="search-results"><li><a href="projects/ait-gait/index.html">IMU gait phase segmentation</a></li><li><a href="projects/smart-socks/index.html">Smart Socks for gait and rehabilitation</a></li><li><a href="projects/archsense/index.html">ArchSense wearable plantar loading and arch-index analysis</a></li><li><a href="projects/tongue-mouse/index.html">Tongue-controlled assistive mouse</a></li><li><a href="projects/dual-chamber/index.html">Dual-chamber capacitive uroflowmeter</a></li><li><a href="projects/ultrasonic/index.html">Ultrasonic uroflowmeter</a></li><li><a href="projects/gait-mat/index.html">Capacitive gait analysis mat</a></li><li><a href="projects/rapd/index.html">Pupillometer and deep learning for pupil response assessment</a></li></ul>
+</dialog>
+<main id="main">
+<section id="home" class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-layout">
+    <figure class="hero-photo">
+      <img src="assets/shiva-sai-thadem.webp" alt="Portrait of Shiva Sai Thadem" width="1280" height="1074" fetchpriority="high">
+    </figure>
+    <div class="hero-copy">
+      <p class="hero-byline">Biomedical engineering undergraduate researcher</p>
+      <h1 id="hero-title">Shiva Sai<br>Thadem</h1>
+      <p class="lede">I develop wearable sensing and machine-learning tools for human movement analysis and physiological assessment.</p>
+      <a class="subtle hero-link" href="#projects">View selected work</a>
+    </div>
+  </div>
+</section>
+<section id="about" class="section wrap about" aria-labelledby="about-heading">
+  <div>
+    <h2 id="about-heading">About me</h2>
+    <p class="role">B.Tech. Biomedical Engineering · NIT Raipur · August 2023–May 2027 (expected) · CPI 8.08/10</p>
+    <p class="about-intro">I am a Biomedical Engineering undergraduate at the National Institute of Technology Raipur, India, exploring the intersection of Artificial Intelligence, Wearable Sensing, Computational Biomechanics, and Embedded Systems.
+My work bridges computational intelligence and physical system development, combining machine learning, biomedical signal processing, sensor design, and embedded electronics to address real-world healthcare and human–computer interaction challenges.
+Through academic and industry research experiences, I have contributed to funded research, patent-related innovation, an academic publication, and the development of functional biomedical prototypes.
+I’m seeking a thesis-based master’s degree focused on wearable sensing, machine learning, and biomedical signal processing. My long-term goal is to become a research engineer.</p>
+    <ul class="topic-tags" role="list" aria-label="Topics"><li>Artificial Intelligence</li><li>Wearable Sensing</li><li>Biomechanics</li><li>Embedded Systems</li></ul>
+    <a class="button" href="#projects">View selected work</a>
+  </div>
+</section>
+<section id="experience" class="section wrap portfolio-section" aria-labelledby="experience-heading">
+  <h2 id="experience-heading">Research &amp; Industry Experience</h2>
+  <div class="experience-grid">
+    <article class="experience-card">
+      <p class="scholarly-type">December 2025–present</p>
+      <h3>Avvari Innovation and Technology</h3>
+      <p class="role">Research Intern · AI/ML and Computational Gait Analysis</p>
+      <p>Integrated an IMU-based gait-phase segmentation module into an existing framework. Research affiliations include IIIT Hyderabad and NIT Rourkela.</p>
+      <a class="subtle" href="projects/ait-gait/index.html">IMU gait phase segmentation</a>
+    </article>
+    <article class="experience-card">
+      <p class="scholarly-type">January–October 2025</p>
+      <h3>IIIT Hyderabad &amp; NIT Rourkela</h3>
+      <p class="role">Research Intern · Deep Learning and Wearable Intelligence</p>
+      <p>Built a dorsal-foot accelerometer classification pipeline, evaluated it using a participant-level split, and presented the Smart Socks demo at iHub, IIIT Hyderabad.</p>
+      <a class="subtle" href="projects/smart-socks/index.html">Smart Socks case study</a>
+    </article>
+    <article class="experience-card">
+      <p class="scholarly-type">May–July 2025</p>
+      <h3>NIT Rourkela</h3>
+      <p class="role">Project Intern · Biomedical Sensor Design and Instrumentation</p>
+      <p>Co-developed, calibrated, and bench-tested a dual-chamber capacitive uroflowmeter at steady and variable flows.</p>
+      <a class="subtle" href="projects/dual-chamber/index.html">Dual-chamber uroflowmeter</a>
+    </article>
+    <article class="experience-card">
+      <p class="scholarly-type">December 2024</p>
+      <h3>NIT Rourkela</h3>
+      <p class="role">Project Intern · Analog Electronics &amp; Sensor Circuit Design</p>
+      <p>Built an LC oscillator readout for non-contact liquid-level sensing and compared parallel-plate and coplanar electrodes in bench tests.</p>
+    </article>
+  </div>
+</section>
+<section id="projects" aria-labelledby="projects-heading">
+  <div class="section wrap">
+    <h2 id="projects-heading">Selected Research &amp; Innovations</h2>
+    <h3 class="project-group-title">AI &amp; Machine Learning</h3>
+    <div class="features"><article class="feature">
+      <figure class="feature-figure">
+        <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/ait-gait/README.md" aria-label="View IMU gait phase segmentation on GitHub">
+      <img src="assets/ait-gait.webp" alt="Independent synthetic gait-cycle demo showing simulated motion and detected cycle markers." width="1250" height="500" loading="lazy">
+    </a>
+        <figcaption>Independent synthetic gait-cycle demo showing simulated motion and detected cycle markers.</figcaption></figure>
+      <div class="feature-copy">
+        <p class="kicker">AIT · December 2025–present</p>
+        <h4><a class="project-title" href="projects/ait-gait/index.html">IMU gait phase segmentation</a></h4>
+        <p class="method">IMU time-series segmentation · 1D CNN–BiLSTM</p>
+        <p class="summary">Developed and integrated an IMU-based gait-phase segmentation module into an existing gait-analysis framework.</p>
+
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Wearable IMUs</li><li>Gait Analysis</li><li>Signal Processing</li></ul>
+        <a class="subtle" href="projects/ait-gait/index.html">Read case study<span class="visually-hidden"> for IMU gait phase segmentation</span></a>
+      </div>
+    </article><article class="feature">
+      <figure class="feature-figure">
+        <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/smart-socks/README.md" aria-label="View Smart Socks for gait and rehabilitation on GitHub">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/smart-socks.webp" alt="Foot-mounted sensor photo and reference diagram of a sock-mounted accelerometer." width="1560" height="576" loading="lazy">
+    </a>
+        <figcaption>Foot-mounted sensor photo and reference diagram of a sock-mounted accelerometer.</figcaption>
+      </figure>
+      <div class="feature-copy">
+        <p class="kicker">IIIT Hyderabad and NIT Rourkela · January–October 2025</p>
+        <h4><a class="project-title" href="projects/smart-socks/index.html">Smart Socks for gait and rehabilitation</a></h4>
+        <p class="method">1D convolutional neural network</p>
+        <p class="summary">Trained a 1D CNN on dorsal-foot accelerometer signals to classify level walking, stair ascent, and stair descent.</p>
+        <p class="metric">
+      <strong>87.7%</strong>
+      <span>Macro-F1 on the subject-independent test split</span>
+    </p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Wearable IMUs</li><li>Activity Classification</li><li>1D CNN</li></ul>
+        <a class="subtle" href="projects/smart-socks/index.html">Read case study<span class="visually-hidden"> for Smart Socks for gait and rehabilitation</span></a>
+      </div>
+    </article><article class="feature">
+      <figure class="feature-figure">
+        <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/rapd/README.md" aria-label="View Pupillometer and deep learning for pupil response assessment on GitHub">
+      <img src="assets/rapd.webp" alt="Blank MATLAB prototype output panel showing the proposed pupil measurements and RAPD grade indicators." width="800" height="600" loading="lazy">
+    </a>
+        <figcaption>Blank MATLAB prototype output panel showing the proposed pupil measurements and RAPD grade indicators.</figcaption></figure>
+      <div class="feature-copy">
+        <p class="kicker">March–July 2025</p>
+        <h4><a class="project-title" href="projects/rapd/index.html">Pupillometer and deep learning for pupil response assessment</a></h4>
+        <p class="method">Optical sensing and deep learning</p>
+        <p class="summary">Designed a pupillometer product specification combining pupil-response assessment and deep-learning eye-image classification.</p>
+
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Optical Sensing</li><li>Deep Learning</li><li>Pupil Response</li></ul>
+        <a class="subtle" href="projects/rapd/index.html">Read case study<span class="visually-hidden"> for Pupillometer and deep learning for pupil response assessment</span></a>
+      </div>
+    </article></div>
+  </div>
+<section id="engineering" class="section archive" aria-labelledby="engineering-heading">
+  <div class="wrap">
+    <header class="section-head">
+      <h3 id="engineering-heading" class="project-group-title">Engineering Projects</h3>
+      <p>Wearable sensing, assistive technology, and biomedical instrumentation.</p>
+    </header>
+    <div class="filters" role="group" aria-label="Filter engineering projects"><button class="filter" type="button" aria-pressed="true" data-filter="all">All</button><button class="filter" type="button" aria-pressed="false" data-filter="Gait &amp; wearables">Gait &amp; wearables</button><button class="filter" type="button" aria-pressed="false" data-filter="Assistive technology">Assistive technology</button><button class="filter" type="button" aria-pressed="false" data-filter="Instrumentation">Instrumentation</button></div>
+    <p id="project-count" class="visually-hidden" aria-live="polite"></p>
+    <div class="grid"><article class="card" data-category="Gait &amp; wearables">
+      <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/archsense/README.md" aria-label="View ArchSense wearable plantar loading and arch-index analysis on GitHub">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/archsense.webp" alt="ArchSense prototype worn on the foot, annotated placement of seven force-sensitive resistors, and the strap-mounted electronics enclosure." width="1600" height="1000" loading="lazy">
+    </a>
+      <div class="card-copy">
+        <p class="meta">Team lead · February–November 2025 · Prototype photos</p>
+        <h4><a class="project-title" href="projects/archsense/index.html">ArchSense wearable plantar loading and arch-index analysis</a></h4>
+        <p class="summary">Built a wearable insole to estimate arch index during standing and walking using plantar loading measured by seven force-sensitive resistors.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Arch Index</li><li>Plantar Pressure</li><li>ESP32</li></ul>
+        <a class="subtle" href="projects/archsense/index.html">Read case study<span class="visually-hidden"> for ArchSense wearable plantar loading and arch-index analysis</span></a>
+      </div>
+    </article><article class="card" data-category="Assistive technology">
+      <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/tongue-mouse/README.md" aria-label="View Tongue-controlled assistive mouse on GitHub">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/tongue-mouse.webp" alt="KiCad schematic of the later ICM-45605 SPI front end for the compact PCB." width="1099" height="772" loading="lazy">
+    </a>
+      <div class="card-copy">
+        <p class="meta">Team lead · June 2026–present · Project schematic</p>
+        <h4><a class="project-title" href="projects/tongue-mouse/index.html">Tongue-controlled assistive mouse</a></h4>
+        <p class="summary">Built an inertial sensing interface to demonstrate hands-free Bluetooth cursor control on Windows.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Assistive Technology</li><li>Bluetooth LE</li><li>Embedded Systems</li></ul>
+        <a class="subtle" href="projects/tongue-mouse/index.html">Read case study<span class="visually-hidden"> for Tongue-controlled assistive mouse</span></a>
+      </div>
+    </article><article class="card" data-category="Instrumentation">
+      <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/dual-chamber/README.md" aria-label="View Dual-chamber capacitive uroflowmeter on GitHub">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/dual-chamber.webp" alt="Wide view of the liquid-flow bench setup, including the test vessel, instrumentation, and plotted sensor output." width="970" height="728" loading="lazy">
+    </a>
+      <div class="card-copy">
+        <p class="meta">NIT Rourkela · May–July 2025 · Bench photo</p>
+        <h4><a class="project-title" href="projects/dual-chamber/index.html">Dual-chamber capacitive uroflowmeter</a></h4>
+        <p class="summary">Developed a dual-chamber uroflowmeter that uses capacitive sensing to track liquid level. The fast chamber follows changes in filling, while the slow chamber provides a steadier reference.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Capacitive Sensing</li><li>Flow Measurement</li><li>Biomedical Instrumentation</li></ul>
+        <a class="subtle" href="projects/dual-chamber/index.html">Read case study<span class="visually-hidden"> for Dual-chamber capacitive uroflowmeter</span></a>
+      </div>
+    </article><article class="card" data-category="Instrumentation">
+      <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/ultrasonic/README.md" aria-label="View Ultrasonic uroflowmeter on GitHub">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/ultrasonic.webp" alt="Front and overhead views of the ultrasonic uroflowmeter prototype, showing the chair, funnel, and collection container." width="1600" height="1000" loading="lazy">
+    </a>
+      <div class="card-copy">
+        <p class="meta">NIT Raipur · November 2024–December 2025 · Prototype photos</p>
+        <h4><a class="project-title" href="projects/ultrasonic/index.html">Ultrasonic uroflowmeter</a></h4>
+        <p class="summary">Built and calibrated a real-time uroflowmeter that uses an ultrasonic sensor to track the liquid level in a container. Our team presented the prototype at the VIGYAAN National Science Exhibition at NIT Raipur and won first place.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Ultrasonic Sensing</li><li>Flow Measurement</li><li>Calibration</li></ul>
+        <a class="subtle" href="projects/ultrasonic/index.html">Read case study<span class="visually-hidden"> for Ultrasonic uroflowmeter</span></a>
+      </div>
+    </article><article class="card" data-category="Gait &amp; wearables">
+      <a class="visual" href="https://github.com/shivasaithadem/engineering-portfolio/blob/main/projects/gait-mat/README.md" aria-label="View Capacitive gait analysis mat on GitHub">
+      <img src="https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/gait-mat.webp" alt="Four views of a foot on the capacitive gait analysis mat, showing heel contact, flat-foot contact, and the heel raised." width="1600" height="1000" loading="lazy">
+    </a>
+      <div class="card-copy">
+        <p class="meta">Independent project · March–April 2024 · Prototype photos</p>
+        <h4><a class="project-title" href="projects/gait-mat/index.html">Capacitive gait analysis mat</a></h4>
+        <p class="summary">Used capacitive sensing to measure how footsteps compress a mat and visualize loading over time.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Capacitive Sensing</li><li>Gait Analysis</li><li>Plantar Loading</li></ul>
+        <a class="subtle" href="projects/gait-mat/index.html">Read case study<span class="visually-hidden"> for Capacitive gait analysis mat</span></a>
+      </div>
+    </article></div>
+  </div>
+</section>
+</section>
+<section id="publications" class="section wrap portfolio-section" aria-labelledby="publications-heading">
+  <h2 id="publications-heading">Publications &amp; Intellectual Property</h2>
+    <article class="scholarly-entry">
+      <p class="scholarly-type">Intellectual property · Indian patent application ongoing</p>
+      <h3><a href="projects/dual-chamber/index.html">Dual-Chamber Fluid Sensing &amp; Measurement Technology</a></h3>
+      <p><em>A Method for Measurement of the Flow Level and Flow Rate in a Container Using Slow and Fast Filling Chamber.</em></p>
+      <p>Co-developed a dual-chamber capacitive uroflowmeter with Dr. Ravi Kant Avvari to capture rapid flow changes and estimate average flow.</p>
+      <p>Listed as a co-applicant on the patent specification.</p>
+      <ul class="topic-tags" role="list" aria-label="Topics"><li>Sensor Design</li><li>Biomedical Instrumentation</li><li>Measurement Systems</li></ul>
+    </article>
+    <article class="scholarly-entry">
+      <p class="scholarly-type">Scholarly publication · Book chapter · August 2025–June 2026</p>
+      <h3>Diagnosis of Urinary Incontinence: A Biomechanical Understanding</h3>
+      <p>Co-authored a book chapter on the biomechanics of urinary incontinence and its relevance to physiological assessment and diagnostic technologies.</p>
+      <ul class="topic-tags" role="list" aria-label="Topics"><li>Biomechanics</li><li>Scientific Writing</li><li>Biomedical Research</li></ul>
+    </article>
+</section>
+<section id="honors" class="section wrap recognition portfolio-section" aria-labelledby="recognition-heading">
+    <h2 id="recognition-heading">Honors, Awards &amp; Research Funding</h2>
+    <ul class="achievement-grid">
+      <li class="achievement">
+        <h3>₹5,00,000</h3>
+        <p class="achievement-label">Research Funding</p>
+        <p>Contributed to funded IMU-based wearable sensing and gait analysis research at IIIT Hyderabad in 2025.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Wearable Sensing</li><li>IMU Research</li></ul>
+      </li>
+      <li class="achievement">
+        <h3>1 Patent Application</h3>
+        <p class="achievement-label">Research &amp; Innovation</p>
+        <p>Dual-chamber capacitive uroflowmetry technology. Application ongoing.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Capacitive Sensing</li><li>Uroflowmetry</li></ul>
+      </li>
+      <li class="achievement">
+        <h3>1 Book Chapter</h3>
+        <p class="achievement-label">Academic Publication</p>
+        <p>Diagnosis of Urinary Incontinence: A Biomechanical Understanding.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Urinary Biomechanics</li><li>Scientific Writing</li></ul>
+      </li>
+      <li class="achievement">
+        <h3>1st Place</h3>
+        <p class="achievement-label">National Recognition</p>
+        <p>Team award at the VIGYAAN National Science Exhibition, NIT Raipur, for the ultrasonic uroflowmeter.</p>
+        <ul class="topic-tags" role="list" aria-label="Topics"><li>Ultrasonic Sensing</li><li>Biomedical Prototyping</li></ul>
+      </li>
+    </ul>
+  </section>
+<section id="conferences" class="section wrap portfolio-section" aria-labelledby="conferences-heading">
+  <h2 id="conferences-heading">Conferences &amp; Scientific Engagement</h2>
+    <article class="scholarly-entry">
+      <p class="scholarly-type">International conference · December 2024</p>
+      <h3>Understanding Wearable Devices</h3>
+      <p>Presented at the BITES International Conference at NIT Rourkela, focusing on wearable technologies and their relevance to biomedical engineering.</p>
+      <ul class="topic-tags" role="list" aria-label="Topics"><li>Wearable Technology</li><li>Scientific Communication</li></ul>
+    </article>
+  <article class="scholarly-entry">
+    <p class="scholarly-type">Conference participation · December 2024</p>
+    <h3>Advances in Cardiovascular Maladies and Innovative Therapeutic Approaches</h3>
+    <p>Participated in the conference at NIT Rourkela.</p>
+  </article>
+</section>
+<section id="workshops" class="section wrap portfolio-section" aria-labelledby="workshops-heading">
+  <h2 id="workshops-heading">Technical Workshops &amp; Certifications</h2>
+  <div class="experience-grid">
+    <article class="experience-card">
+      <h3>Deep Learning Specialization</h3>
+      <p>DeepLearning.AI on Coursera · February 2024</p>
+      <ul class="topic-tags" role="list" aria-label="Topics"><li>Deep Learning</li><li>Neural Networks</li></ul>
+    </article>
+    <article class="experience-card">
+      <h3>Summer Arduino Workshop</h3>
+      <p>Helped conduct and participated in a three-month workshop at Avvari Innovation and Technology.</p>
+      <ul class="topic-tags" role="list" aria-label="Topics"><li>Arduino</li><li>Embedded Prototyping</li></ul>
+    </article>
+    <article class="experience-card">
+      <h3>Hands-on Innovation in Arduino and VHDL with Biomedical Sensors</h3>
+      <p>NIT Raipur · October 2024</p>
+      <ul class="topic-tags" role="list" aria-label="Topics"><li>Arduino</li><li>VHDL</li><li>Biomedical Sensors</li></ul>
+    </article>
+  </div>
+</section>
+<section id="expertise" class="section wrap portfolio-section" aria-labelledby="expertise-heading">
+  <h2 id="expertise-heading">Technical Expertise</h2>
+  <div class="experience-grid">
+    <article class="experience-card"><h3>AI, ML &amp; Signal Processing</h3><ul class="topic-tags" role="list" aria-label="Topics"><li>Python</li><li>MATLAB</li><li>SciPy</li><li>1D CNNs</li><li>BiLSTM</li><li>Kalman Smoothing</li><li>Time-Series Classification</li><li>Normalization</li><li>Feature Extraction</li><li>Subject-Independent Validation</li></ul></article>
+    <article class="experience-card"><h3>Embedded Systems</h3><ul class="topic-tags" role="list" aria-label="Topics"><li>C / C++</li><li>ESP32</li><li>nRF52840</li><li>Arduino</li><li>Raspberry Pi</li><li>Zephyr RTOS</li><li>BLE HID</li><li>I²C</li><li>SPI</li><li>ADC</li><li>Analog Multiplexing</li></ul></article>
+    <article class="experience-card"><h3>Sensing &amp; Instrumentation</h3><ul class="topic-tags" role="list" aria-label="Topics"><li>Inertial Sensors</li><li>Capacitive Sensing</li><li>Ultrasonic Sensing</li><li>Force-Sensitive Resistors</li><li>LC Oscillator Circuits</li><li>Calibration</li><li>LabVIEW</li></ul></article>
+    <article class="experience-card"><h3>Prototyping &amp; Design</h3><ul class="topic-tags" role="list" aria-label="Topics"><li>KiCad</li><li>SolidWorks</li><li>Fusion 360</li><li>Proteus</li><li>Fritzing</li></ul></article>
+  </div>
+</section>
+</main>
+<script defer src="filters.js"></script>
+<footer id="contact" class="footer">
+  <div class="wrap footer-layout">
+    <h2>Résumé &amp; Contact</h2>
+    <div class="contact-links">
+      <a class="button" href="assets/shiva-sai-thadem-resume.pdf" download>Download résumé (PDF)</a>
+      <a class="subtle" href="https://www.linkedin.com/in/shivasai-thadem/">LinkedIn</a>
+      <a class="subtle" href="https://github.com/shivasaithadem">GitHub</a>
+      <a class="subtle" href="mailto:shivasai.thadem762@gmail.com">Email Shiva</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
