@@ -20,6 +20,6 @@ I helped develop, calibrate, and bench-test the prototype as a project intern. B
 
 ## Patent application
 
-An Indian patent application was filed for this work. Detailed schematics, chamber dimensions, firmware, calibration parameters, and raw test data are withheld from this public summary.
+The Indian patent application for this work is ongoing. Detailed schematics, chamber dimensions, firmware, calibration parameters, and raw test data are withheld from this public summary.
 
 [Read the portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/dual-chamber/)
