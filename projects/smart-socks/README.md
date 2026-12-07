@@ -13,4 +13,4 @@ Train a 1D CNN to classify level walking, stair ascent, and stair descent using 
 
 The synthetic run and the independent HuGaDB benchmark each have their own results. The 77.4% figure on the portfolio describes the original project.
 
-[Read the portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/smart-socks/)
+[Read the portfolio case study](https://shivasaithadem.github.io/engineering-portfolio/projects/smart-socks/)

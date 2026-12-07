@@ -35,4 +35,4 @@ The [supplied prototype firmware](firmware/main.c) is the Zephyr application sou
 
 References: [MPU6050 register map](https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Register-Map.pdf) · [Nordic BLE HID mouse sample](https://nrfconnectdocs.nordicsemi.com/ncs/latest/nrf/samples/bluetooth/peripheral_hids_mouse/README.html)
 
-[Read the portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/tongue-mouse/)
+[Read the portfolio case study](https://shivasaithadem.github.io/engineering-portfolio/projects/tongue-mouse/)

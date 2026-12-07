@@ -11,4 +11,4 @@ Selected projects in wearable sensing, machine learning, assistive technology, a
 - [Ultrasonic uroflowmeter](projects/ultrasonic/README.md)
 - [Capacitive gait analysis mat](projects/gait-mat/README.md)
 
-[View the portfolio](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/)
+[View the portfolio](https://shivasaithadem.github.io/engineering-portfolio/)

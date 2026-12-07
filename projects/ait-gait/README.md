@@ -11,4 +11,4 @@ The demo uses a simulated motion signal to detect one marker per gait cycle. The
 - [Run instructions](demo/README.md)
 - [Demo results (JSON)](demo/example/results.json)
 
-[Read the portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/ait-gait/)
+[Read the portfolio case study](https://shivasaithadem.github.io/engineering-portfolio/projects/ait-gait/)

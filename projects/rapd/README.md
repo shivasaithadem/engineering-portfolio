@@ -18,4 +18,4 @@ A team prototype explored whether software could quantify differences in left an
 
 A separate image classifier explored three categories: normal, blurry, and cataract-affected eye images. The app panel illustrates the proposed output, with the measurement fields left blank.
 
-[Read the portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/rapd/)
+[Read the portfolio case study](https://shivasaithadem.github.io/engineering-portfolio/projects/rapd/)

@@ -23,4 +23,4 @@ python capacitive_mat_sim.py
 
 The script writes `capacitive_mat_data.csv` and `capacitive_mat_heatmap.png` to the current directory.
 
-[Read the portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/gait-mat/)
+[Read the portfolio case study](https://shivasaithadem.github.io/engineering-portfolio/projects/gait-mat/)

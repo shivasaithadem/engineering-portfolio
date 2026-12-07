@@ -2,7 +2,7 @@
 
 ArchSense is a wearable insole prototype for estimating arch index during standing and walking. Seven force-sensitive resistors (FSRs) sample plantar loading across the heel, midfoot, and forefoot. The force-based estimate uses the midfoot's share of the total force measured by the sensors.
 
-[Portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/archsense/index.html)
+[Portfolio case study](https://shivasaithadem.github.io/engineering-portfolio/projects/archsense/index.html)
 
 ## Insole design and sensor placement
 

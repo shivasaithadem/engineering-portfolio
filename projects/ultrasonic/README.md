@@ -19,4 +19,4 @@ python uroflow_sim.py
 
 The command generates `uroflow_data.csv` and `uroflow_plot.png`. To analyze the supplied CSV directly, run `python uroflow_sim.py uroflow_data.csv`.
 
-[Read the portfolio case study](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/projects/ultrasonic/)
+[Read the portfolio case study](https://shivasaithadem.github.io/engineering-portfolio/projects/ultrasonic/)
