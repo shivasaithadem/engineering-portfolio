@@ -1,0 +1,36 @@
+{
+  "data_source": "synthetic",
+  "matching_tolerance_seconds": 0.1,
+  "reference_markers": 11,
+  "detected_markers": 11,
+  "matched_markers": 11,
+  "false_positives": 0,
+  "missed_markers": 0,
+  "mean_absolute_timing_error_ms": 15.45,
+  "reference_times_seconds": [
+    0.55,
+    1.65,
+    2.75,
+    3.85,
+    4.95,
+    6.05,
+    7.15,
+    8.25,
+    9.35,
+    10.45,
+    11.55
+  ],
+  "detected_times_seconds": [
+    0.56,
+    1.68,
+    2.74,
+    3.88,
+    4.96,
+    6.04,
+    7.18,
+    8.24,
+    9.34,
+    10.44,
+    11.56
+  ]
+}
