@@ -1,0 +1,89 @@
+{
+  "dataset": "Synthetic Smart Socks demo",
+  "seed": 42,
+  "window_samples": 128,
+  "stride_samples": 64,
+  "class_order": [
+    "Level walking",
+    "Stair ascent",
+    "Stair descent"
+  ],
+  "selected_epoch": 7,
+  "split": {
+    "train": {
+      "participants": [
+        4,
+        5
+      ],
+      "windows": 18
+    },
+    "validation": {
+      "participants": [
+        3,
+        7,
+        8
+      ],
+      "windows": 27
+    },
+    "test": {
+      "participants": [
+        1,
+        2,
+        6
+      ],
+      "windows": 27
+    }
+  },
+  "validation": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class_f1": {
+      "Level walking": 1.0,
+      "Stair ascent": 1.0,
+      "Stair descent": 1.0
+    },
+    "confusion_matrix": [
+      [
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        9
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class_f1": {
+      "Level walking": 1.0,
+      "Stair ascent": 1.0,
+      "Stair descent": 1.0
+    },
+    "confusion_matrix": [
+      [
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        9
+      ]
+    ]
+  }
+}

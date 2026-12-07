@@ -1,0 +1,99 @@
+{
+  "dataset": "HuGaDB v1",
+  "seed": 42,
+  "window_samples": 128,
+  "stride_samples": 64,
+  "class_order": [
+    "Level walking",
+    "Stair ascent",
+    "Stair descent"
+  ],
+  "selected_epoch": 1,
+  "split": {
+    "train": {
+      "participants": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18
+      ],
+      "windows": 8515
+    },
+    "validation": {
+      "participants": [
+        3,
+        5,
+        16
+      ],
+      "windows": 1639
+    },
+    "test": {
+      "participants": [
+        2,
+        9,
+        14
+      ],
+      "windows": 1434
+    }
+  },
+  "validation": {
+    "accuracy": 0.976815,
+    "macro_f1": 0.959433,
+    "per_class_f1": {
+      "Level walking": 0.991707,
+      "Stair ascent": 0.930841,
+      "Stair descent": 0.955752
+    },
+    "confusion_matrix": [
+      [
+        1136,
+        16,
+        0
+      ],
+      [
+        2,
+        249,
+        0
+      ],
+      [
+        1,
+        19,
+        216
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.981869,
+    "macro_f1": 0.971125,
+    "per_class_f1": {
+      "Level walking": 0.988474,
+      "Stair ascent": 0.955,
+      "Stair descent": 0.9699
+    },
+    "confusion_matrix": [
+      [
+        1072,
+        15,
+        6
+      ],
+      [
+        2,
+        191,
+        1
+      ],
+      [
+        2,
+        0,
+        145
+      ]
+    ]
+  }
+}
