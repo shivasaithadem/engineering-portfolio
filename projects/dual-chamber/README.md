@@ -10,7 +10,7 @@ I helped develop, calibrate, and bench-test the prototype as a project intern. B
 
 ## Frequency vs. sample index demo
 
-[Watch the 24-second bench demo](https://shivasaithadem.github.io/engineering-portfolio/projects/dual-chamber/#frequency-demo) or [open the MP4](https://shiva-sai-thadem-portfolio.groovy-crow-4079.chatgpt.site/assets/dual-chamber-frequency-demo.mp4). The horizontal axis shows the sample index and the vertical axis shows the readout frequency. The trace shows a relatively steady segment followed by a drop and gradual change in frequency during the run.
+[Watch the 24-second bench demo](https://shivasaithadem.github.io/engineering-portfolio/projects/dual-chamber/#frequency-demo) or [open the MP4](https://shivasaithadem.github.io/engineering-portfolio/assets/dual-chamber-frequency-demo.mp4). The horizontal axis shows the sample index and the vertical axis shows the readout frequency. The trace shows a relatively steady segment followed by a drop and gradual change in frequency during the run.
 
 ## Bench photos
 
